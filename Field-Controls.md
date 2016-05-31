@@ -12,6 +12,8 @@ The Field Control Module must export the following members:
 * `name` - the name which will be used to identify the control in the Form Designer. 
 * `component-name` - The name which will be used by the platform to register the component. *Note: it is essential to the platform that this value is unique but this value is not exposed to the users except through the rendered source. Therefore, we may want to consider having this value be systematically assigned in the future. 
 
+> Currently, the Form Designer expects to find a configuration view model based on the convention `.\[component-name]-config`. The designer will error if the file is missing.
+
 # View Model
 ## Base 
 For simplicity, a base object is provided which handles the requirements of the Form Designer. It is recommended that all field controls extend on this base object as seen in the example below. 
