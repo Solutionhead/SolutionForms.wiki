@@ -1,0 +1,4 @@
+## Friday, 7/28/2017
+When working with dynamic-form-ui component from a custom component, there is no way to pass the initial values in through the component parameters (component constructor). Instead, you have to place a watcher on the `exports` param and call it's `setFieldValues` after the exported object has been initialized and subscribers have been notified. It would simplify the use of the component from customizations if the parent could pass the initial values into the component--possibly as an observable. 
+
+Another possible consideration would be allowing a callback function to be passed in a la the `exports` member. The component could then execute the callback function after the component has been initialized which would indicate to the parent component that it's ok to handle any initialization code which is dependent on the sub component.
